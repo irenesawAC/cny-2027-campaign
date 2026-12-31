@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "campaign": "AC CNY 2027 — Dress Your Story",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "aspectRatio": "9:16"
+  },
+  "layerOrder": [
+    "customerPhoto",
+    "decorativeOverlay",
+    "officialLogo",
+    "editableTagline",
+    "fixedCampaignText"
+  ],
+  "coordinateSystem": "normalized 0–1, origin top-left; anchors center",
+  "logoPolicy": "Use only supplied official black or white assets. Never redraw or recolor.",
+  "entries": [
+    {
+      "id": "B10",
+      "name": "Blush Pink Goat",
+      "collection": "goat",
+      "asset": "overlays/01-b10-blush-pink-goat.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.49,
+        "y": 0.67,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.49,
+        "y": 0.75,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "282x478+27+16",
+        "alphaWeightedCoveragePercent": 35.0,
+        "fullyTransparentPixelsPercent": 61.2,
+        "center100pxFullyTransparent": true
+      }
+    },
+    {
+      "id": "A01",
+      "name": "Golden Goat",
+      "collection": "goat",
+      "asset": "overlays/02-a01-golden-goat.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.55,
+        "y": 0.66,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.55,
+        "y": 0.74,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "279x478+329+16",
+        "alphaWeightedCoveragePercent": 29.9,
+        "fullyTransparentPixelsPercent": 64.5,
+        "center100pxFullyTransparent": true
+      }
+    },
+    {
+      "id": "B01",
+      "name": "Golden Goat & Lantern",
+      "collection": "goat",
+      "asset": "overlays/03-b01-golden-goat-lantern.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.52,
+        "y": 0.66,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.52,
+        "y": 0.74,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "283x478+626+15",
+        "alphaWeightedCoveragePercent": 34.2,
+        "fullyTransparentPixelsPercent": 59.3,
+        "center100pxFullyTransparent": true
+      }
+    },
+    {
+      "id": "A04",
+      "name": "Modern Ink Goat",
+      "collection": "goat",
+      "asset": "overlays/04-a04-modern-ink-goat.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.48,
+        "y": 0.68,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.48,
+        "y": 0.76,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "279x471+924+24",
+        "alphaWeightedCoveragePercent": 24.3,
+        "fullyTransparentPixelsPercent": 70.3,
+        "center100pxFullyTransparent": true
+      }
+    },
+    {
+      "id": "B04",
+      "name": "Prosperity Goat",
+      "collection": "goat",
+      "asset": "overlays/05-b04-prosperity-goat.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.47,
+        "y": 0.67,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.47,
+        "y": 0.75,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "282x475+1220+19",
+        "alphaWeightedCoveragePercent": 33.1,
+        "fullyTransparentPixelsPercent": 60.7,
+        "center100pxFullyTransparent": true
+      }
+    },
+    {
+      "id": "A02",
+      "name": "Oriental Lantern",
+      "collection": "cny",
+      "asset": "overlays/06-a02-oriental-lantern.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.52,
+        "y": 0.75,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.52,
+        "y": 0.83,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "279x465+27+523",
+        "alphaWeightedCoveragePercent": 36.5,
+        "fullyTransparentPixelsPercent": 58.3,
+        "center100pxFullyTransparent": true
+      }
+    },
+    {
+      "id": "B09",
+      "name": "Golden Blossom",
+      "collection": "cny",
+      "asset": "overlays/07-b09-golden-blossom.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.75,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.83,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "280x466+328+523",
+        "alphaWeightedCoveragePercent": 27.3,
+        "fullyTransparentPixelsPercent": 66.6,
+        "center100pxFullyTransparent": true
+      }
+    },
+    {
+      "id": "B03",
+      "name": "Blossom & Fan",
+      "collection": "cny",
+      "asset": "overlays/08-b03-blossom-fan.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.69,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.77,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "286x474+623+518",
+        "alphaWeightedCoveragePercent": 32.8,
+        "fullyTransparentPixelsPercent": 61.1,
+        "center100pxFullyTransparent": true
+      }
+    },
+    {
+      "id": "B08",
+      "name": "Traditional Lantern",
+      "collection": "cny",
+      "asset": "overlays/09-b08-traditional-lantern.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.54,
+        "y": 0.74,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.54,
+        "y": 0.82,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "287x465+917+523",
+        "alphaWeightedCoveragePercent": 40.0,
+        "fullyTransparentPixelsPercent": 55.6,
+        "center100pxFullyTransparent": true
+      }
+    },
+    {
+      "id": "B06",
+      "name": "Pink Blossom",
+      "collection": "cny",
+      "asset": "overlays/10-b06-pink-blossom.png",
+      "logo": {
+        "asset": "official AC logo (provide separately)",
+        "allowedColors": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "anchor": "center",
+        "x": 0.5,
+        "y": 0.16,
+        "maxWidth": 0.44
+      },
+      "tagline": {
+        "editable": true,
+        "anchor": "center",
+        "x": 0.48,
+        "y": 0.73,
+        "maxWidth": 0.65,
+        "fontSizePx": 64,
+        "maxLines": 2,
+        "color": "auto-black-or-white"
+      },
+      "fixedText": {
+        "editable": false,
+        "text": "DRESS YOUR STORY · 穿出你的故事",
+        "anchor": "center",
+        "x": 0.48,
+        "y": 0.81,
+        "maxWidth": 0.78,
+        "fontSizePx": 30,
+        "color": "auto-black-or-white"
+      },
+      "quality": {
+        "sourceCrop": "290x472+1218+519",
+        "alphaWeightedCoveragePercent": 30.2,
+        "fullyTransparentPixelsPercent": 65.0,
+        "center100pxFullyTransparent": true
+      }
+    }
+  ]
+}
