@@ -10,3 +10,5 @@ Plain HTML, CSS and JavaScript, with no build step. Open `index.html` through an
 - `testMode: true` shows the test tools (test OTP `123456`, test clock, test besties). Set it to `false` before going live.
 
 Developer handover: https://claude.ai/artifact/TEjysNix56vtfj4DznUndE
+
+Live site: https://cny-2027-campaign.vercel.app (auto-deploys from main)
